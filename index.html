@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@Nombre Mystere</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <!-- loader anime  -->
+    <div id="loader">
+      <div class="loader-content">
+        <div class="logo-loader">?</div>
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <p id="loaderStatus">Initialisation du système...</p>
+      </div>
+    </div>
+
+    <!-- start header -->
+    <header>
+      <div class="title">
+        <img
+          src="./assets/images/question-circle-svgrepo-com.svg"
+          alt="question-circle-svgrepo-com.svg"
+        />
+        <h1>Nombre Mystere</h1>
+      </div>
+    </header>
+
+    <!-- start main  -->
+    <main>
+      <div class="left-side">
+        <div class="container">
+          <h2>Devinez le nombre mystère entre 1 et 100</h2>
+          <input
+            type="number"
+            id="guessInput"
+            placeholder="Entrez votre nombre"
+          />
+          <button id="guessButton">Deviner</button>
+          <p class="message">Commencez à deviner...</p>
+        </div>
+        <div class="result">
+          <div class="score-game">
+            <p class="score">Score :</p>
+            <p id="scoreValue">20</p>
+          </div>
+          <div class="best-score-game">
+            <p class="best-score">Meilleur score :</p>
+            <p id="bestScoreValue">0</p>
+          </div>
+        </div>
+      </div>
+      <div class="right-side">
+        <button class="btn-modal">?</button>
+        <div class="instruction hidden">
+          <h2>🎮 Comment jouer ?</h2>
+          <div class="modal-body">
+            <p>
+              L'ordinateur a choisi un nombre entre <strong>1 et 100</strong>.
+            </p>
+            <ul>
+              <li>
+                🎯 <strong>Trouvez le nombre</strong> avec le meilleur score.
+              </li>
+              <li>📉 Chaque erreur retire <strong>2 points</strong>.</li>
+              <li>
+                🏆 Le <strong>Meilleur Score</strong> est sauvegardé localement.
+              </li>
+            </ul>
+            <p class="tip">
+              <em
+                >Conseil : Utilisez la stratégie de division par deux pour
+                gagner à tous les coups !</em
+              >
+            </p>
+          </div>
+        </div>
+        <div class="overlay-modal hidden"><p>Press ESC to close</p></div>
+      </div>
+      <span class="random-number">?</span>
+
+      <button id="refreshButton">
+        <img
+          src="./assets/images/refresh-svgrepo-com.svg"
+          alt="refresh-svgrepo-com.svg"
+        />
+      </button>
+      <button id="muteBtn" class="btn-secondary">🔊</button>
+    </main>
+
+    <!-- start footer -->
+    <footer>
+      <p>© 2026 Delfred. Tous droits réservés.</p>
+    </footer>
+
+    <audio
+      id="sound-success"
+      src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3"
+    ></audio>
+    <audio
+      id="sound-error"
+      src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"
+    ></audio>
+    <audio
+      id="sound-click"
+      src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"
+    ></audio>
+    <audio
+      id="sound-lose"
+      src="https://assets.mixkit.co/active_storage/sfx/2530/2530-preview.mp3"
+    ></audio>
+    <script src="./assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
