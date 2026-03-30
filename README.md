@@ -142,6 +142,9 @@ playSound("success")
 
 Un bouton permet d'activer ou désactiver tous les sons.
 
+### Live Demo
+https://delguessnumber.netlify.app/
+
 ### 🔄 Reset du jeu
 
 Le bouton reset recharge simplement la page :
