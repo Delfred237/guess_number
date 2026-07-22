@@ -136,12 +136,16 @@ h2 {
   margin-bottom: 1rem;
 }
 
+.random-container {
+  text-align: center;
+  margin: 1rem 0;
+}
+
 .random-number {
-  display: block;
+  display: inline-block;
   text-align: center;
   font-size: 5rem;
   font-weight: 800;
-  margin: 1rem 0;
   color: var(--primary);
   text-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
 }
@@ -319,7 +323,7 @@ button#guessButton:hover {
 /* Refresh Button Floating */
 #refreshButton {
   background-color: transparent;
-  position: fixed;
+  position: absolute;
   bottom: 2rem;
   right: 2rem;
   border-radius: 50%;
@@ -418,7 +422,7 @@ footer {
     text-shadow: 0 0 10px var(--accent);
   }
   50% {
-    transform: scale(1.2);
+    transform: scale(1.1);
     text-shadow: 0 0 30px var(--accent);
   }
   100% {
